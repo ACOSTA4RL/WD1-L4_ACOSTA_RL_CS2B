@@ -1,0 +1,127 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #0078d4;
+    color: white;
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    display: flex;
+    padding: 20px;
+}
+
+/* Products section (80%) */
+.products {
+    width: 80%;
+    padding-right: 20px;
+}
+
+/* Row 1: Drinks (Flex) */
+.drinks .cards {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+/* Row 2: Snacks (Grid) */
+.snacks .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    gap: 15px;
+    margin-top: 10px;
+    object-fit: absolute;
+}
+
+.order-now {
+    background-color: lawngreen;
+    color: whitesmoke;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.remove-now {
+    background-color: coral;
+    color: whitesmoke;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.buy-now {
+    background-color: green;
+    color: whitesmoke;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.card {
+    background-color: lightblue;
+    border-radius: 10px;
+    border: 1px solid;
+    text-align: center;
+    padding: 5px;
+}
+
+.card img {
+    width: 100%;
+    height: 120px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+/* Cart section (20%) */
+.cart {
+    width: 20%;
+    background-color: lightcyan;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.cart ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.cart li {
+    background: white;
+    padding: 5px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+.add to cart {
+    background-color: greenyellow;
+}
+/* Footer */
+footer {
+    background-color: #0078d4;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}

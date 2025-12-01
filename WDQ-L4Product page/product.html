@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WD1-LA3 Product Page</title>
+    <link rel="stylesheet" href="style/style.css">
+    <!-- FIXED: Use <script> instead of <link> -->
+    <script src="script/script.js" defer></script>
+</head>
+
+<body>
+    <!-- HEADER (Sticky) -->
+    <header>
+        <h1>My Product Page</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="product.html">Products</a>
+            <a href="#">Contact Us</a>
+            <a href="#">About</a>
+        </nav>
+    </header>
+
+    <!-- MAIN BODY -->
+    <main>
+        <!-- Left side: products (80%) -->
+        <section class="products">
+
+            <!-- Row 1: Drinks (flex layout) -->
+            <div class="row drinks">
+                <h2>Drinks</h2>
+                <div class="cards">
+                    <div class="card">
+                        <img src="src/drink1.jpg" alt="">
+                        <p>SPRITE 1.5L<br>45 pesos</p>
+                        <button class="order-now">Add to Cart</button>
+                    </div>
+
+                    <div class="card">
+                        <img src="src/drink2.jpg" alt="">
+                        <p>STING 330ml<br>20 pesos</p>
+                        <button class="order-now">Add to Cart</button>
+                    </div>
+
+                    <div class="card">
+                        <img src="src/drink3.jpg" alt="">
+                        <p>MOUNTAIN DEW 1.5L<br>45 pesos</p>
+                        <button class="order-now">Add to Cart</button>
+                    </div>
+
+                    <div class="card">
+                        <img src="src/drink4.jpg" alt="">
+                        <p>PEPSI 330ml<br>20 pesos</p>
+                        <button class="order-now">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2: Snacks (grid layout) -->
+            <div class="row snacks">
+                <h2>Snacks</h2>
+                <div class="grid">
+                    <div class="card">
+                        <img src="src/snack1.jpg" alt="">
+                        <p>NOVA 38g<br>17 pesos</p>
+                        <button class="order-now">Add to Cart</button>
+                    </div>
+
+                    <div class="card">
+                        <img src="src/snack2.jpg" alt="">
+                        <p>PIATTOS 85g<br>15 pesos</p>
+                        <button class="order-now">Add to Cart</button>
+                    </div>
+
+                    <div class="card">
+                        <img src="src/snack3.jpg" alt="">
+                        <p>MOBY CARAMEL 90g<br>17 pesos</p>
+                        <button class="order-now">Add to Cart</button>
+                    </div>
+
+                    <div class="card">
+                        <img src="src/snack4.jpg" alt="">
+                        <p>CLOVER 145g<br>15 pesos</p>
+                        <button class="order-now">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right side: Cart (20%) -->
+        <aside class="cart">
+            <h2>🛒 Cart</h2>
+            <p>List:</p>
+            <ul></ul>
+
+            <button class="remove-now">Remove from Cart</button>
+
+            <p>Total:</p>
+            <button class="buy-now">Order</button>
+        </aside>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>DEVELOPED BY: R Jay Luis Acosta</p>
+    </footer>
+
+</body>
+</html>
